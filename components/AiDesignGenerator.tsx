@@ -44,7 +44,7 @@ const AiDesignGenerator: React.FC<AiDesignGeneratorProps> = ({ onUseDesign }) =>
 
             // Using the correct model for image generation
             const response = await ai.models.generateContent({
-                model: 'gemini-1.5-flash-image',
+                model: 'gemini-1.5-flash',
                 contents: {
                     parts: [{ text: finalPrompt }]
                 },
