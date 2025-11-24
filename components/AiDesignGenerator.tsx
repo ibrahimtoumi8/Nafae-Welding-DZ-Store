@@ -29,7 +29,7 @@ const AiDesignGenerator: React.FC<AiDesignGeneratorProps> = ({ onUseDesign }) =>
         setError(null);
 
         try {
-            // Ensure we use process.env.API_KEY as per guidelines and consistency
+
             const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_API_KEY });
             
             // تحسين الطلب للحصول على نتائج واقعية
@@ -76,7 +76,7 @@ const AiDesignGenerator: React.FC<AiDesignGeneratorProps> = ({ onUseDesign }) =>
 
         } catch (err) {
             console.error("Image generation error:", err);
-            setError("حدث خطأ أثناء الاتصال بالخادم. يرجى التأكد من إعدادات API KEY في Vercel.");
+            setError("حدث خطأ أثناء توليد التصميم. يرجى التأكد من تفعيل مفتاح الذكاء الاصطناعي ");
         } finally {
             setLoading(false);
         }
